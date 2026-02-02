@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou o Matheus! 👋
 
-<!--
-**Matheuscardozo-dev/Matheuscardozo-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia Elétrica** apaixonado por tecnologia, automação e desenvolvimento de sistemas. No meu GitHub, você encontrará projetos que unem o mundo físico ao digital.
 
-Here are some ideas to get you started:
+## 🚀 Sobre Mim
+- ⚡ Atualmente cursando **Engenharia Elétrica**.
+- 🐍 Desenvolvedor **Python**.
+- 🛠️ experiencia com assistencia técnica de computadores
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Habilidades Técnicas
+- **Linguagens:** Python, C.
+- **Frameworks/Ferramentas:** django, Git/GitHub.
+- **Hardware:** Manutenção de hardware, circuitos eletrônicos e projetos com Arduino.
